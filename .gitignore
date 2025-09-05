@@ -1,0 +1,17 @@
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# Archivos locales del usuario
+config/open_defaults.json.local
+
+# Logs
+logs/
+*.log
+
+# Paquetes generados
+*.pkg.tar.zst
+*.tar.gz
